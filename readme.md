@@ -43,6 +43,3 @@ passionate_about: ["CyberSecurity", "UI/UX"]
 
 ---
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7d0c746e-e0e8-4d52-93ae-b42d147c7203" alt="Minimal goodbye illustration" width="240">
-</p>
